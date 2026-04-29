@@ -1,0 +1,23 @@
+# Node/JS
+node_modules/
+.env
+*.log
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Go
+*.exe
+*.test
+vendor/
+
+# General
+.DS_Store
+.vscode/
+.idea/
+*.swp
